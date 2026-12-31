@@ -1,0 +1,1463 @@
+{
+  "settings": {
+    "orgName": "উত্তরণ বছর ব্যাপি সঞ্চয়ের লটারি-২০২৭",
+    "orgSlogan": "সুসময়ে সঞ্চয় করলে, দুঃসময়ে সহায়তা মেলে",
+    "logoUrl": "/logo.png",
+    "primaryColor": "#804483",
+    "royalColor": "#35203F",
+    "accentColor": "#D4A017",
+    "secondaryColor": "#B1B72E",
+    "footerText": "© ২০২২-২০২৭ উত্তরণ বছর ব্যাপি সঞ্চয়ের লটারি",
+    "defaultUnitPrice": "2500",
+    "activeMonth": "1",
+    "activeYear": "2027",
+    "drawTargetDate": "2027-01-07T16:08",
+    "drawTitle": "পরবর্তী ড্র শুরু হতে বাকি"
+  },
+  "members": [
+    {
+      "ID": "M001",
+      "Name": "সুজন ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M002",
+      "Name": "জসিম ভাই",
+      "Quantity": 4,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M003",
+      "Name": "রাংসা ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M004",
+      "Name": "নাজমুল ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M005",
+      "Name": "শাহেদ ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M006",
+      "Name": "আসাদ ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M007",
+      "Name": "মেহেদী ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M008",
+      "Name": "মাজহার ভাই",
+      "Quantity": 7,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M009",
+      "Name": "কাজল ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M010",
+      "Name": "কায়সার ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M011",
+      "Name": "পিয়াস ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M012",
+      "Name": "আতিক ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M013",
+      "Name": "পঙ্কজ ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M014",
+      "Name": "মোতাসিম ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M015",
+      "Name": "সাঈদ ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M016",
+      "Name": "রুবাইয়েত ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M017",
+      "Name": "নাইমুল ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M019",
+      "Name": "শান্ত ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M020",
+      "Name": "সবুজ ভাই",
+      "Quantity": 1,
+      "Status": "Archived",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z",
+      "ArchivedAt": "2026-12-31T08:54:30.731Z"
+    },
+    {
+      "ID": "M021",
+      "Name": "শাইখুল ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M022",
+      "Name": "মহাসিন ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M023",
+      "Name": "হিমেল ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M024",
+      "Name": "শাওন ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M025",
+      "Name": "সাইদুর ভাই",
+      "Quantity": 3,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M026",
+      "Name": "এহসান ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M027",
+      "Name": "মারুফ ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M028",
+      "Name": "সাকিব ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M029",
+      "Name": "মিজান ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M030",
+      "Name": "সাইফুল ভাই",
+      "Quantity": 1,
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "UpdatedAt": "2026-12-30T08:00:25.595Z"
+    },
+    {
+      "ID": "M031",
+      "Name": "রূপক ভাই",
+      "Quantity": 2,
+      "Status": "Active",
+      "CreatedAt": "2026-12-31T08:54:46.965Z",
+      "UpdatedAt": "2026-12-31T08:54:46.965Z"
+    }
+  ],
+  "monthlyRecords": [
+    {
+      "ID": "2027-01-M001",
+      "MemberID": "M001",
+      "Month": 1,
+      "Year": 2027,
+      "Quantity": 1,
+      "UnitPrice": 2500,
+      "Amount": 2500,
+      "Status": "Due",
+      "PaidAt": "",
+      "UpdatedAt": "2026-12-30T10:54:41.911Z"
+    },
+    {
+      "ID": "2027-01-M031",
+      "MemberID": "M031",
+      "Month": 1,
+      "Year": 2027,
+      "Quantity": 2,
+      "UnitPrice": 2500,
+      "Amount": 5000,
+      "Status": "Due",
+      "PaidAt": "",
+      "UpdatedAt": "2026-12-31T08:59:59.473Z"
+    },
+    {
+      "ID": "2027-01-M029",
+      "MemberID": "M029",
+      "Month": 1,
+      "Year": 2027,
+      "Quantity": 1,
+      "UnitPrice": 2500,
+      "Amount": 2500,
+      "Status": "Due",
+      "PaidAt": "",
+      "UpdatedAt": "2026-12-31T09:00:00.351Z"
+    }
+  ],
+  "winners": [],
+  "admins": [
+    {
+      "ID": "ADM-001",
+      "Username": "admin",
+      "FullName": "প্রধান অ্যাডমিন",
+      "Role": "Super Admin",
+      "PasswordHash": "$2b$10$70vZhNQS9zO3dP2Vl7DhHeyhtJjt3gSqOKmcHBTpAWO0yC9TpEQvW",
+      "Status": "Active",
+      "CreatedAt": "2026-12-30T08:00:25.595Z",
+      "LastLogin": "2026-12-31T08:53:56.663Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "ID": "LOG-050589",
+      "Timestamp": "2026-12-31T09:07:30.589Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-970662",
+      "Timestamp": "2026-12-31T09:06:10.662Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "Unscheduled 15:02"
+    },
+    {
+      "ID": "LOG-937346",
+      "Timestamp": "2026-12-31T09:05:37.346Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-824490",
+      "Timestamp": "2026-12-31T09:03:44.490Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "0 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-821602",
+      "Timestamp": "2026-12-31T09:03:41.602Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "Unscheduled 15:02"
+    },
+    {
+      "ID": "LOG-813157",
+      "Timestamp": "2026-12-31T09:03:33.157Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-720367",
+      "Timestamp": "2026-12-31T09:02:00.367Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-718947",
+      "Timestamp": "2026-12-31T09:01:58.947Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "2026-12-31 15:02"
+    },
+    {
+      "ID": "LOG-685270",
+      "Timestamp": "2026-12-31T09:01:25.270Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-654787",
+      "Timestamp": "2026-12-31T09:00:54.787Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "Unscheduled 15:01"
+    },
+    {
+      "ID": "LOG-640004",
+      "Timestamp": "2026-12-31T09:00:40.004Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "Unscheduled 12:33"
+    },
+    {
+      "ID": "LOG-605860",
+      "Timestamp": "2026-12-31T09:00:05.860Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-602986",
+      "Timestamp": "2026-12-31T09:00:02.986Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-600351",
+      "Timestamp": "2026-12-31T09:00:00.351Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M029 (1/2027)",
+      "PreviousValue": "2500 (Paid)",
+      "UpdatedValue": "2500 (Due)"
+    },
+    {
+      "ID": "LOG-599473",
+      "Timestamp": "2026-12-31T08:59:59.473Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M031 (1/2027)",
+      "PreviousValue": "5000 (Paid)",
+      "UpdatedValue": "5000 (Due)"
+    },
+    {
+      "ID": "LOG-595676",
+      "Timestamp": "2026-12-31T08:59:55.676Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "ADD_PAYMENT",
+      "Target": "M029 (1/2027)",
+      "PreviousValue": "-",
+      "UpdatedValue": "2500 (Paid)"
+    },
+    {
+      "ID": "LOG-584215",
+      "Timestamp": "2026-12-31T08:59:44.215Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "ADD_PAYMENT",
+      "Target": "M031 (1/2027)",
+      "PreviousValue": "-",
+      "UpdatedValue": "5000 (Paid)"
+    },
+    {
+      "ID": "LOG-298398",
+      "Timestamp": "2026-12-31T08:54:58.398Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "Unscheduled 12:33"
+    },
+    {
+      "ID": "LOG-286965",
+      "Timestamp": "2026-12-31T08:54:46.965Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "ADD_MEMBER",
+      "Target": "M031",
+      "PreviousValue": "-",
+      "UpdatedValue": "রূপক ভাই (Qty:2)"
+    },
+    {
+      "ID": "LOG-270731",
+      "Timestamp": "2026-12-31T08:54:30.731Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "ARCHIVE_MEMBER",
+      "Target": "M020",
+      "PreviousValue": "সবুজ ভাই",
+      "UpdatedValue": "Archived (historical records preserved)"
+    },
+    {
+      "ID": "LOG-244477",
+      "Timestamp": "2026-12-31T08:54:04.477Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "0 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-241294",
+      "Timestamp": "2026-12-31T08:54:01.294Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-236687",
+      "Timestamp": "2026-12-31T08:53:56.688Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-541597",
+      "Timestamp": "2026-12-31T07:02:21.597Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_DISTRIBUTION_SETTINGS",
+      "Target": "Distribution",
+      "PreviousValue": "-",
+      "UpdatedValue": "2026-12-31 12:33"
+    },
+    {
+      "ID": "LOG-497873",
+      "Timestamp": "2026-12-31T07:01:37.873Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-497815",
+      "Timestamp": "2026-12-31T07:01:37.815Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-489248",
+      "Timestamp": "2026-12-31T07:01:29.248Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-489233",
+      "Timestamp": "2026-12-31T07:01:29.233Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-488389",
+      "Timestamp": "2026-12-31T07:01:28.389Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-488369",
+      "Timestamp": "2026-12-31T07:01:28.369Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-487540",
+      "Timestamp": "2026-12-31T07:01:27.540Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-486947",
+      "Timestamp": "2026-12-31T07:01:26.947Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-486431",
+      "Timestamp": "2026-12-31T07:01:26.431Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-485951",
+      "Timestamp": "2026-12-31T07:01:25.951Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-485435",
+      "Timestamp": "2026-12-31T07:01:25.435Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-484844",
+      "Timestamp": "2026-12-31T07:01:24.844Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-483261",
+      "Timestamp": "2026-12-31T07:01:23.261Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-483222",
+      "Timestamp": "2026-12-31T07:01:23.222Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-470681",
+      "Timestamp": "2026-12-31T07:01:10.681Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-470653",
+      "Timestamp": "2026-12-31T07:01:10.653Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-470112",
+      "Timestamp": "2026-12-31T07:01:10.112Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-470096",
+      "Timestamp": "2026-12-31T07:01:10.096Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-468780",
+      "Timestamp": "2026-12-31T07:01:08.780Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-468752",
+      "Timestamp": "2026-12-31T07:01:08.752Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-468156",
+      "Timestamp": "2026-12-31T07:01:08.156Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-468135",
+      "Timestamp": "2026-12-31T07:01:08.135Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-467560",
+      "Timestamp": "2026-12-31T07:01:07.560Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-467527",
+      "Timestamp": "2026-12-31T07:01:07.527Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-466924",
+      "Timestamp": "2026-12-31T07:01:06.924Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-466904",
+      "Timestamp": "2026-12-31T07:01:06.904Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-465897",
+      "Timestamp": "2026-12-31T07:01:05.897Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-465876",
+      "Timestamp": "2026-12-31T07:01:05.876Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-454008",
+      "Timestamp": "2026-12-31T07:00:54.008Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-453988",
+      "Timestamp": "2026-12-31T07:00:53.988Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-199341",
+      "Timestamp": "2026-12-31T06:56:39.341Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-199316",
+      "Timestamp": "2026-12-31T06:56:39.316Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-195590",
+      "Timestamp": "2026-12-31T06:56:35.590Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-191343",
+      "Timestamp": "2026-12-31T06:56:31.343Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-186468",
+      "Timestamp": "2026-12-31T06:56:26.468Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-186453",
+      "Timestamp": "2026-12-31T06:56:26.453Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-185718",
+      "Timestamp": "2026-12-31T06:56:25.718Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-185688",
+      "Timestamp": "2026-12-31T06:56:25.688Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-637608",
+      "Timestamp": "2026-12-31T06:47:17.608Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-637592",
+      "Timestamp": "2026-12-31T06:47:17.592Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-636522",
+      "Timestamp": "2026-12-31T06:47:16.522Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-636498",
+      "Timestamp": "2026-12-31T06:47:16.498Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-629937",
+      "Timestamp": "2026-12-31T06:47:09.937Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-629918",
+      "Timestamp": "2026-12-31T06:47:09.918Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "RESET_DISTRIBUTION",
+      "Target": "Month 1/2027",
+      "PreviousValue": "4 winners",
+      "UpdatedValue": "Cleared for new draw"
+    },
+    {
+      "ID": "LOG-375955",
+      "Timestamp": "2026-12-31T06:42:55.955Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-375941",
+      "Timestamp": "2026-12-31T06:42:55.941Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-966125",
+      "Timestamp": "2026-12-31T06:36:06.125Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-966107",
+      "Timestamp": "2026-12-31T06:36:06.107Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-845134",
+      "Timestamp": "2026-12-31T06:34:05.134Z",
+      "AdminUser": "auto-draw",
+      "AdminRole": "System",
+      "ActionType": "AUTO_RAFFLE_DRAW",
+      "Target": "Month 1/2027",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners drawn automatically"
+    },
+    {
+      "ID": "LOG-901799",
+      "Timestamp": "2026-12-30T13:05:01.799Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-873697",
+      "Timestamp": "2026-12-30T13:04:33.697Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-381464",
+      "Timestamp": "2026-12-30T10:59:41.464Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "DELETE_MEMBER",
+      "Target": "M018",
+      "PreviousValue": "রোমান ভাই",
+      "UpdatedValue": "Deleted"
+    },
+    {
+      "ID": "LOG-342453",
+      "Timestamp": "2026-12-30T10:59:02.453Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-081911",
+      "Timestamp": "2026-12-30T10:54:41.911Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "2500 (Paid)",
+      "UpdatedValue": "2500 (Due)"
+    },
+    {
+      "ID": "LOG-075123",
+      "Timestamp": "2026-12-30T10:54:35.123Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-883901",
+      "Timestamp": "2026-12-30T10:51:23.901Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "2500 (Due)",
+      "UpdatedValue": "2500 (Paid)"
+    },
+    {
+      "ID": "LOG-839749",
+      "Timestamp": "2026-12-30T10:50:39.749Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-433736",
+      "Timestamp": "2026-12-30T10:43:53.737Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-757124",
+      "Timestamp": "2026-12-30T10:15:57.124Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-024344",
+      "Timestamp": "2026-12-30T10:03:44.344Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-003133",
+      "Timestamp": "2026-12-30T10:03:23.134Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-683082",
+      "Timestamp": "2026-12-30T08:51:23.082Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-676881",
+      "Timestamp": "2026-12-30T08:51:16.881Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 8"
+    },
+    {
+      "ID": "LOG-670722",
+      "Timestamp": "2026-12-30T08:51:10.722Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-542944",
+      "Timestamp": "2026-12-30T08:49:02.944Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-538072",
+      "Timestamp": "2026-12-30T08:48:58.072Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-521103",
+      "Timestamp": "2026-12-30T08:48:41.104Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-468547",
+      "Timestamp": "2026-12-30T08:47:48.547Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-074923",
+      "Timestamp": "2026-12-30T08:41:14.923Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-941339",
+      "Timestamp": "2026-12-30T08:39:01.339Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-925410",
+      "Timestamp": "2026-12-30T08:38:45.410Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-914651",
+      "Timestamp": "2026-12-30T08:38:34.651Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-802233",
+      "Timestamp": "2026-12-30T08:36:42.233Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-798643",
+      "Timestamp": "2026-12-30T08:36:38.643Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-787074",
+      "Timestamp": "2026-12-30T08:36:27.074Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 2"
+    },
+    {
+      "ID": "LOG-658998",
+      "Timestamp": "2026-12-30T08:34:18.998Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-450004",
+      "Timestamp": "2026-12-30T08:30:50.004Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "0 winners saved"
+    },
+    {
+      "ID": "LOG-445505",
+      "Timestamp": "2026-12-30T08:30:45.505Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-315594",
+      "Timestamp": "2026-12-30T08:28:35.594Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "4 winners saved"
+    },
+    {
+      "ID": "LOG-304730",
+      "Timestamp": "2026-12-30T08:28:24.730Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-286193",
+      "Timestamp": "2026-12-30T08:28:06.193Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-277485",
+      "Timestamp": "2026-12-30T08:27:57.485Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "SAVE_WINNERS",
+      "Target": "Month 1",
+      "PreviousValue": "-",
+      "UpdatedValue": "1 winners saved"
+    },
+    {
+      "ID": "LOG-266298",
+      "Timestamp": "2026-12-30T08:27:46.298Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "2500 (Paid)",
+      "UpdatedValue": "2500 (Due)"
+    },
+    {
+      "ID": "LOG-265786",
+      "Timestamp": "2026-12-30T08:27:45.786Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "2500 (Due)",
+      "UpdatedValue": "2500 (Paid)"
+    },
+    {
+      "ID": "LOG-264859",
+      "Timestamp": "2026-12-30T08:27:44.859Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "2500 (Paid)",
+      "UpdatedValue": "2500 (Due)"
+    },
+    {
+      "ID": "LOG-263897",
+      "Timestamp": "2026-12-30T08:27:43.897Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "ADD_PAYMENT",
+      "Target": "M001 (1/2027)",
+      "PreviousValue": "-",
+      "UpdatedValue": "2500 (Paid)"
+    },
+    {
+      "ID": "LOG-259329",
+      "Timestamp": "2026-12-30T08:27:39.329Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "UPDATE_SETTINGS",
+      "Target": "Settings",
+      "PreviousValue": "-",
+      "UpdatedValue": "Active Month: 1"
+    },
+    {
+      "ID": "LOG-225398",
+      "Timestamp": "2026-12-30T08:27:05.398Z",
+      "AdminUser": "admin",
+      "AdminRole": "Super Admin",
+      "ActionType": "LOGIN",
+      "Target": "Auth",
+      "PreviousValue": "-",
+      "UpdatedValue": "Logged in"
+    },
+    {
+      "ID": "LOG-1001",
+      "Timestamp": "2026-12-30T08:00:25.595Z",
+      "AdminUser": "system",
+      "AdminRole": "System",
+      "ActionType": "INIT",
+      "Target": "Database",
+      "PreviousValue": "-",
+      "UpdatedValue": "Initialized Uttoron 2027 Node.js database with 30 members (48 tokens)"
+    }
+  ],
+  "counters": {
+    "nextMemberNumber": 32
+  },
+  "revokedTokens": [],
+  "distributionSettings": {
+    "scheduleDate": "",
+    "scheduleTime": "15:02",
+    "announcementDuration": 10,
+    "publicationInterval": 10,
+    "scheduledCount": 4,
+    "scrollSpeed": 30,
+    "enableAnimations": true,
+    "reducedMotionMode": false,
+    "drawEnabled": true,
+    "drawMenuEnabled": true,
+    "drawTitle": "পরবর্তী ড্র শুরু হতে বাকি",
+    "drawCompletedMessage": "বিজয়ীদের তালিকা Winner পেজে দেখুন — পরবর্তী মাসের নতুন ড্র শীঘ্রই শুরু হবে।",
+    "scheduleApproved": true
+  },
+  "distributionHistory": []
+}
